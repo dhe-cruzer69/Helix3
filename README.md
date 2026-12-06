@@ -1,4 +1,4 @@
-# x4-ai
+# Helix3
 
 **Provider-agnostic AI abstraction layer**
 
